@@ -1,0 +1,776 @@
+.student-home {
+  min-height: 100vh;
+  padding: 0 44px 70px;
+
+  background:
+    radial-gradient(
+      circle at 85% 8%,
+      rgba(126, 219, 212, 0.08),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 8% 40%,
+      rgba(217, 216, 247, 0.06),
+      transparent 26%
+    ),
+    #06142e;
+
+  color: #f5f7ff;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.student-header {
+  width: min(1180px, 100%);
+  height: 72px;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid
+    rgba(156, 170, 192, 0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7edbd4,
+      #d9d8f7
+    );
+
+  color: #06142e;
+
+  box-shadow:
+    0 8px 24px
+    rgba(126, 219, 212, 0.12);
+}
+
+.brand-name {
+  color: #f5f7ff;
+
+  font-size: 15px;
+  font-weight: 650;
+
+  letter-spacing: -0.02em;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.campus-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #9caac0;
+
+  font-size: 12px;
+}
+
+.campus-selector svg {
+  color: #f5f7ff;
+}
+
+.campus-arrow {
+  margin-left: 4px;
+
+  color: #f5f7ff;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero-section {
+  width: min(1180px, 100%);
+
+  min-height: 330px;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 50px;
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.hero-eyebrow {
+  display: block;
+
+  margin-bottom: 18px;
+
+  color: #7edbd4;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 0.2em;
+}
+
+.hero-content h1 {
+  margin: 0;
+
+  color: #f5f7ff;
+
+  font-size: clamp(
+    52px,
+    7vw,
+    82px
+  );
+
+  line-height: 0.98;
+
+  letter-spacing: -0.065em;
+
+  font-weight: 650;
+}
+
+.hero-content h1 span {
+  background:
+    linear-gradient(
+      110deg,
+      #f5f7ff 15%,
+      #d9d8f7 50%,
+      #7edbd4 100%
+    );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+.hero-content p {
+  max-width: 610px;
+
+  margin: 24px 0 0;
+
+  color: #9caac0;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+.operational-status {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: #9caac0;
+
+  font-size: 11px;
+
+  white-space: nowrap;
+}
+
+.operational-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #7edbd4;
+
+  box-shadow:
+    0 0 13px
+    rgba(126, 219, 212, 0.9);
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.services-section {
+  width: min(1180px, 100%);
+
+  margin: 0 auto;
+}
+
+.services-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-bottom: 26px;
+}
+
+.section-label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #7edbd4;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 0.18em;
+}
+
+.services-heading h2 {
+  margin: 0;
+
+  color: #f5f7ff;
+
+  font-size: 28px;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.035em;
+
+  font-weight: 650;
+}
+
+.services-count {
+  color: #73849f;
+
+  font-size: 12px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   SERVICE GRID
+========================================= */
+
+.services-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.service-card {
+  position: relative;
+
+  min-height: 285px;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  border:
+    1px solid
+    rgba(156, 170, 192, 0.14);
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(36, 59, 90, 0.56),
+      rgba(15, 34, 65, 0.68)
+    );
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.service-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  top: -120px;
+  right: -100px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(126, 219, 212, 0.05);
+
+  pointer-events: none;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+
+  border-color:
+    rgba(126, 219, 212, 0.28);
+
+  box-shadow:
+    0 18px 45px
+    rgba(0, 0, 0, 0.18),
+
+    0 0 30px
+    rgba(126, 219, 212, 0.04);
+}
+
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.service-card-top {
+  position: relative;
+
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.service-icon {
+  width: 37px;
+  height: 37px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+
+  color: #f5f7ff;
+
+  background:
+    rgba(126, 219, 212, 0.08);
+
+  border:
+    1px solid
+    rgba(126, 219, 212, 0.15);
+}
+
+.service-status {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 10px;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.service-status.low-wait {
+  color: #7edbd4;
+
+  background:
+    rgba(126, 219, 212, 0.08);
+
+  border:
+    1px solid
+    rgba(126, 219, 212, 0.12);
+}
+
+.service-status.moderate {
+  color: #e6c978;
+
+  background:
+    rgba(230, 201, 120, 0.08);
+
+  border:
+    1px solid
+    rgba(230, 201, 120, 0.12);
+}
+
+.service-status.busy {
+  color: #ff8eaa;
+
+  background:
+    rgba(255, 142, 170, 0.08);
+
+  border:
+    1px solid
+    rgba(255, 142, 170, 0.12);
+}
+
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.service-card-content {
+  position: relative;
+
+  z-index: 1;
+
+  margin-top: 30px;
+}
+
+.service-card-content h3 {
+  margin: 0;
+
+  color: #f5f7ff;
+
+  font-size: 19px;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.025em;
+
+  font-weight: 650;
+}
+
+.service-card-content p {
+  max-width: 470px;
+
+  margin: 10px 0 0;
+
+  color: #9caac0;
+
+  font-size: 12px;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.service-card-divider {
+  position: relative;
+
+  z-index: 1;
+
+  width: 100%;
+  height: 1px;
+
+  margin: auto 0 17px;
+
+  background:
+    rgba(156, 170, 192, 0.12);
+}
+
+
+/* =========================================
+   CARD META
+========================================= */
+
+.service-card-meta {
+  position: relative;
+
+  z-index: 1;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 16px;
+}
+
+.waiting-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #73849f;
+
+  font-size: 11px;
+}
+
+.waiting-info svg {
+  color: #73849f;
+}
+
+.service-card-meta strong {
+  color: #f5f7ff;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   VIEW QUEUE BUTTON
+========================================= */
+
+.view-queue-button {
+  position: relative;
+
+  z-index: 1;
+
+  width: 100%;
+
+  min-height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border:
+    1px solid
+    rgba(156, 170, 192, 0.15);
+
+  border-radius: 12px;
+
+  background:
+    rgba(36, 59, 90, 0.52);
+
+  color: #f5f7ff;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.view-queue-button svg {
+  transition:
+    transform 0.25s ease;
+}
+
+.view-queue-button:hover {
+  background:
+    rgba(126, 219, 212, 0.09);
+
+  border-color:
+    rgba(126, 219, 212, 0.28);
+
+  color: #a8fff5;
+}
+
+.view-queue-button:hover svg {
+  transform:
+    translateX(3px);
+}
+
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.queue-flow-section {
+  width: min(1180px, 100%);
+
+  margin: 52px auto 0;
+}
+
+.queue-flow-card {
+  width: 100%;
+
+  min-height: 66px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  align-items: center;
+
+  border:
+    1px solid
+    rgba(156, 170, 192, 0.13);
+
+  border-radius: 18px;
+
+  background:
+    rgba(15, 34, 65, 0.5);
+
+  overflow: hidden;
+}
+
+.flow-step {
+  min-height: 66px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 0 20px;
+}
+
+.flow-step + .flow-step {
+  border-left:
+    1px solid
+    rgba(156, 170, 192, 0.1);
+}
+
+.flow-number {
+  color: #7edbd4;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.05em;
+}
+
+.flow-text {
+  color: #9caac0;
+
+  font-size: 11px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .student-home {
+    padding:
+      0 24px 60px;
+  }
+
+  .hero-section {
+    min-height: 300px;
+  }
+
+  .hero-content h1 {
+    font-size: 58px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .student-home {
+    padding:
+      0 16px 50px;
+  }
+
+  .student-header {
+    height: 62px;
+  }
+
+  .campus-selector span:not(.campus-arrow) {
+    display: none;
+  }
+
+  .hero-section {
+    min-height: auto;
+
+    padding:
+      80px 0 90px;
+
+    display: block;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+
+  .operational-status {
+    margin-top: 28px;
+  }
+
+  .services-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .services-heading h2 {
+    font-size: 25px;
+  }
+
+  .service-card {
+    min-height: 270px;
+
+    padding: 18px;
+  }
+
+  .queue-flow-card {
+    grid-template-columns: 1fr;
+  }
+
+  .flow-step {
+    min-height: 54px;
+
+    justify-content: flex-start;
+
+    padding: 0 18px;
+  }
+
+  .flow-step + .flow-step {
+    border-left: none;
+
+    border-top:
+      1px solid
+      rgba(156, 170, 192, 0.1);
+  }
+
+}
